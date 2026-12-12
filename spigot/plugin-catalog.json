@@ -92,7 +92,7 @@
         "ViaVersion-*.jar"
       ],
       "variants": {
-        "*": "https://github.com/ViaVersion/ViaVersion/releases/download/5.12.0/ViaVersion-5.12.0.jar"
+        "*": "https://github.com/ViaVersion/ViaVersion/releases/download/5.13.0/ViaVersion-5.13.0.jar"
       },
       "category": "Andere Minecraft-Versionen",
       "status": "verified"
@@ -108,7 +108,7 @@
         "ViaBackwards-*.jar"
       ],
       "variants": {
-        "*": "https://github.com/ViaVersion/ViaBackwards/releases/download/5.12.0/ViaBackwards-5.12.0.jar"
+        "*": "https://github.com/ViaVersion/ViaBackwards/releases/download/5.13.0/ViaBackwards-5.13.0.jar"
       },
       "category": "Andere Minecraft-Versionen",
       "status": "verified"
